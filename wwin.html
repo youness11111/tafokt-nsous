@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Best Tools & Utilities Software</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        nav a{
+            margin-right: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            color: black;
+        }
+
+        .logiciels{
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .logiciel{
+            border: 1px solid black;
+            padding: 15px;
+            width: 30%;
+            text-align: center;
+        }
+
+        button{
+            margin-top: 20px;
+            padding: 10px 30px;
+        }
+    </style>
+
+    <script>
+        function See_all(){
+            alert("Fonction See_all() appelée");
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Titre -->
+    <h1>Best Tools & Utilities Software</h1>
+
+    <!-- Menu -->
+    <nav>
+        <a href="win.html">WINDOWS</a>
+        <a href="mac.html">MAC</a>
+        <a href="android.html">ANDROID</a>
+        <a href="ios.html">IOS</a>
+    </nav>
+
+    <!-- Logiciels -->
+    <div class="logiciels">
+
+        <div class="logiciel">
+            <img src="log1.png" alt="logiciel 1" width="100">
+            <h3>VPN Gate Client</h3>
+            <p><strong>Type :</strong> VPN</p>
+            <p>Permet d'accéder à internet via des serveurs VPN publics.</p>
+        </div>
+
+        <div class="logiciel">
+            <img src="log2.png" alt="logiciel 2" width="100">
+            <h3>SuperAntiSpyware</h3>
+            <p><strong>Type :</strong> Anti-spyware</p>
+            <p>Détecte et supprime les logiciels espions et malveillants.</p>
+        </div>
+
+        <div class="logiciel">
+            <img src="log3.png" alt="logiciel 3" width="100">
+            <h3>Avira Free Security</h3>
+            <p><strong>Type :</strong> Antivirus</p>
+            <p>Protection gratuite contre les virus et menaces.</p>
+        </div>
+
+    </div>
+
+    <!-- Boutons -->
+    <button onclick="See_all()">SEE ALL</button>
+    <button onclick="window.location.href='voter.html'">Voter</button>
+
+</body>
+</html>
